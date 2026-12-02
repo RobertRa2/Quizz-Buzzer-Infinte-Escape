@@ -55,9 +55,7 @@ Pins on each buzzer unit (D1 mini labels):
 
 ## Photos
 
-| Enclosure interior | Prototype on the bench |
-|---|---|
-| ![Interior](docs/interior.jpg) | ![Bench](docs/bench.jpg) |
+![Enclosure interior](docs/interior.jpg)
 
 ## Authors
 
