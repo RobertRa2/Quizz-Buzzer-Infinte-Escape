@@ -3,7 +3,7 @@
 A wireless quiz buzzer system built around ESP8266 (Wemos D1 mini–type) boards, big arcade dome buttons and piezo buzzers. Made for the **Infinite Escape** venue to run quiz rounds the way a TV show does: the first team to press its button wins the right to answer, and everyone else is locked out.
 
 <p align="center">
-  <img src="docs/buzzers.jpg" alt="Two of the finished buzzers" width="600">
+  <img src="images/buzzers.jpg" alt="Two of the finished buzzers" width="600">
 </p>
 
 ## Features
@@ -55,7 +55,7 @@ Pins on each buzzer unit (D1 mini labels):
 
 ## Photos
 
-![Enclosure interior](docs/interior.jpg)
+![Enclosure interior](images/interior.jpg)
 
 ## Authors
 
